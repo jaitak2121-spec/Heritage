@@ -111,7 +111,7 @@ docker compose up --build
 
 - **Frontend Application**: [http://localhost:5173](http://localhost:5173) or [http://localhost:3000](http://localhost:3000)
 - **Backend API**: [http://localhost:8000](http://localhost:8000)
-- **Persistent Data**: SQLite database and uploaded documents are preserved across container restarts via host-volume mounts.
+- **Persistent Data**: SQLite database and uploaded documents are preserved across container restarts via host-volume mounts
 
 ---
 
